@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Neeraj Singh Bisht 👋
 
-<!--
-**neerajbisht964/neerajbisht964** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA undergraduate at Graphic Era University | Fourth semester | Open to IT internships
 
-Here are some ideas to get you started:
+## About me
+I'm interested in Python programming, web development and practical software projects. I'm building my skills through academic projects and hands-on learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+Python · HTML · CSS · JavaScript · Flask · SQL
+
+## Academic projects
+Source code publication is in progress.
+
+- [GEU Attendance System](https://github.com/neerajbisht964/GEU-Attendance-System) — Face recognition attendance project.
+- [GridMind](https://github.com/neerajbisht964/Grid-Mind) — Smart electricity grid simulation.
+- [TravelMate Uttarakhand](https://github.com/neerajbisht964/TravelMate-Uttarakhand) — Travel and budget planning application.
+- [Python Web Scraper](https://github.com/neerajbisht964/Python-Web-Scraper) — Web data extraction and processing project.
+
+## Career interests
+Software development, Python development, web development and IT internships.
