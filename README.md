@@ -9,7 +9,7 @@ I'm interested in Python programming, web development and practical software pro
 Python · HTML · CSS · JavaScript · Flask · SQL
 
 ## Academic projects
-Source code publication is in progress.
+Browse the source code, project documentation and local setup instructions in the repositories below.
 
 - [GEU Attendance System](https://github.com/neerajbisht964/GEU-Attendance-System) — Face recognition attendance project.
 - [GridMind](https://github.com/neerajbisht964/Grid-Mind) — Smart electricity grid simulation.
