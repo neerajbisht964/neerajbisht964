@@ -1,20 +1,43 @@
-# Hi, I'm Neeraj Singh Bisht 👋
+# Neeraj Singh Bisht
 
-BCA undergraduate at Graphic Era University | Fourth semester | Open to IT internships
+**BCA Undergraduate · Python & Web Development · Open to Internships**
 
-## About me
-I'm interested in Python programming, web development and practical software projects. I'm building my skills through academic projects and hands-on learning.
+Graphic Era University, India
 
-## Technologies
-Python · HTML · CSS · JavaScript · Flask · SQL
+I build practical software projects while developing my skills in backend development, web applications, data structures and problem solving. I am looking for internship opportunities where I can contribute, learn from experienced developers and improve real products.
 
-## Academic projects
-Browse the source code, project documentation and local setup instructions in the repositories below.
+## Technical skills
 
-- [GEU Attendance System](https://github.com/neerajbisht964/GEU-Attendance-System) — Face recognition attendance project.
-- [GridMind](https://github.com/neerajbisht964/Grid-Mind) — Smart electricity grid simulation.
-- [TravelMate Uttarakhand](https://github.com/neerajbisht964/TravelMate-Uttarakhand) — Travel and budget planning application.
-- [Python Web Scraper](https://github.com/neerajbisht964/Python-Web-Scraper) — Web data extraction and processing project.
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, JavaScript, SQL |
+| Web development | HTML, CSS, Flask |
+| Data & computer vision | Pandas, NumPy, OpenCV, Beautiful Soup |
+| Tools | Git, GitHub, VS Code |
+| Fundamentals | Data structures, algorithms, REST APIs |
 
-## Career interests
-Software development, Python development, web development and IT internships.
+## Featured projects
+
+| Project | What it demonstrates |
+| --- | --- |
+| [GEU Attendance System](https://github.com/neerajbisht964/GEU-Attendance-System) | Python, OpenCV, face recognition, attendance records and CSV reporting |
+| [GridMind](https://github.com/neerajbisht964/Grid-Mind) | Flask APIs, graph algorithms, priority queues and educational grid simulation |
+| [TravelMate Uttarakhand](https://github.com/neerajbisht964/TravelMate-Uttarakhand) | Responsive web UI, destination recommendations, route planning and weather API integration |
+| [Python Web Scraper](https://github.com/neerajbisht964/Python-Web-Scraper) | HTTP requests, HTML parsing, data extraction and API error handling |
+
+These are academic and personal learning projects. Each repository contains source code and setup documentation; prototype limitations are documented where applicable.
+
+## Current focus
+
+- Improving Python and Flask backend development.
+- Building reliable APIs with input validation and error handling.
+- Practising testing, debugging and clean Git workflows.
+- Strengthening data structures, algorithms and SQL.
+
+## Internship interests
+
+Software Development · Python Development · Web Development · IT Internships
+
+Open to remote internship opportunities in India and internationally.
+
+[Explore my repositories](https://github.com/neerajbisht964?tab=repositories)
