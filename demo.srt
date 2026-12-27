@@ -1,0 +1,143 @@
+1
+00:00:00,300 --> 00:00:04,833
+Vice Chancellor, imagine a student in a computer lab who cannot remember a rule
+
+2
+00:00:04,833 --> 00:00:09,367
+about Python. The network is down and the instructor is busy. Can the student find
+
+3
+00:00:09,367 --> 00:00:13,900
+the rule and check it independently?
+
+4
+00:00:14,800 --> 00:00:19,800
+Pagewise searches one approved document on the computer itself. This demonstration
+
+5
+00:00:19,800 --> 00:00:24,800
+uses the public Python help manual, arranged into three hundred and fourteen
+
+6
+00:00:24,800 --> 00:00:29,800
+pages. A small next word model helps rank the passages.
+
+7
+00:00:30,700 --> 00:00:35,233
+Here is an actual response from the assistant. Ask what lambda expressions create.
+
+8
+00:00:35,233 --> 00:00:39,767
+The answer says anonymous functions. Students can open page one hundred and fifty
+
+9
+00:00:39,767 --> 00:00:44,300
+four to check the surrounding explanation.
+
+10
+00:00:45,200 --> 00:00:49,800
+Now suppose several surrounding functions bind the same name. Which one wins? The
+
+11
+00:00:49,800 --> 00:00:54,400
+reference says that the nearest binding is used. The student can inspect the exact
+
+12
+00:00:54,400 --> 00:00:59,000
+wording on page one hundred and sixty two.
+
+13
+00:00:59,900 --> 00:01:04,567
+Now ask about hostel fees. The Python manual cannot answer this. The assistant
+
+14
+00:01:04,567 --> 00:01:09,233
+declines the question. A campus edition should also direct students to the right
+
+15
+00:01:09,233 --> 00:01:13,900
+office, instead of quoting a fee from memory.
+
+16
+00:01:14,800 --> 00:01:20,200
+No cloud service receives the question from this app. That reduces the number of
+
+17
+00:01:20,200 --> 00:01:25,600
+places a student query travels. Local processing does not solve every privacy
+
+18
+00:01:25,600 --> 00:01:31,000
+problem. Shared devices still need access controls and a clear update process.
+
+19
+00:01:31,900 --> 00:01:36,767
+In the first run, nineteen answers passed the strict check. Giving more weight to
+
+20
+00:01:36,767 --> 00:01:41,633
+distinctive words raised that number to twenty two. This is a small development
+
+21
+00:01:41,633 --> 00:01:46,500
+set, so the next test should use fresh questions from students.
+
+22
+00:01:47,400 --> 00:01:52,233
+After loading, responses took about two and a half milliseconds on average in the
+
+23
+00:01:52,233 --> 00:01:57,067
+test environment. Peak memory stayed around thirty six mebibytes. We should repeat
+
+24
+00:01:57,067 --> 00:02:01,900
+those measurements on the oldest machines in your lab.
+
+25
+00:02:02,800 --> 00:02:07,400
+Here is a failure. The question is about checking dictionary keys. The assistant
+
+26
+00:02:07,400 --> 00:02:12,000
+retrieves a related method instead. The passage exists but answers the wrong
+
+27
+00:02:12,000 --> 00:02:16,600
+question. A source link makes that mistake visible.
+
+28
+00:02:17,500 --> 00:02:21,933
+Two of the twenty five responses missed the question. Another failed the page
+
+29
+00:02:21,933 --> 00:02:26,367
+check even though a different page supported the answer. A teacher should review
+
+30
+00:02:26,367 --> 00:02:30,800
+meaning alongside the automatic score before any rollout.
+
+31
+00:02:31,700 --> 00:02:36,467
+In week one, choose a lecturer and an approved syllabus. We will collect thirty
+
+32
+00:02:36,467 --> 00:02:41,233
+new questions, try them on actual lab computers, and compare correct citations and
+
+33
+00:02:41,233 --> 00:02:46,000
+time spent against ordinary document search.
+
+34
+00:02:46,900 --> 00:02:51,067
+Would you nominate one course and one lab for a week? Keep private records out of
+
+35
+00:02:51,067 --> 00:02:55,233
+the pilot. At the end, review the errors with faculty and decide whether students
+
+36
+00:02:55,233 --> 00:02:59,400
+find trustworthy answers faster.

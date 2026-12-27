@@ -1,0 +1,26 @@
+Level	Question	Expected answer	Page	Evidence cue
+Easy	What does the pass statement do when executed?	Nothing. It is a null operation.	174	null operation
+Easy	What do lambda expressions create?	Anonymous functions.	154	anonymous functions
+Easy	What is the purpose of assert statements?	To insert debugging assertions.	1	debugging assertions
+Easy	Which brackets enclose a list display?	Square brackets.	155	square brackets
+Easy	What does a dictionary display enclose in curly braces?	Dictionary items or key/value pairs.	108	curly braces
+Easy	Where can an await expression be used?	Only inside a coroutine function.	24	coroutine function
+Easy	What does the while statement repeatedly execute?	The suite while its expression is true.	310	repeated execution
+Easy	What does continue do in the nearest enclosing loop?	It starts the next cycle of that loop.	84	next cycle
+Easy	How does a global statement interpret the listed identifiers?	As global names.	140	as globals
+Easy	Which operators test for membership?	in and not in.	152	test for membership
+Hard	Which nonlocal binding is used if several enclosing scopes bind the same name?	The nearest binding.	162	nearest binding
+Hard	What exception does raise trigger without an active exception?	RuntimeError.	176	runtimeerror
+Hard	Does a break execute the optional else clause of the loop?	No. It skips the optional else.	33	skipping the optional
+Hard	When return leaves a try statement does the finally clause execute first?	Yes. It runs before the function exits.	179	before really leaving
+Hard	When a dictionary display repeats the same key which value is kept?	The last value for that key wins.	108	last one given
+Hard	How often is the target evaluated in augmented assignment?	Exactly once.	23	only evaluated once
+Hard	What does membership in a dictionary check by default?	It checks keys.	152	given key
+Hard	When a break terminates a for loop does the control target lose its value?	No. It keeps its current value.	33	keeps its current value
+Hard	How does the power operator bind relative to unary operators on its left and right?	More tightly on its left and less tightly on its right.	175	less tightly
+Hard	What happens to an object in truth testing if __len__ returns zero?	The object is considered false unless __bool__ takes precedence.	243	returns zero
+Absent	What is the hostel fee for first year students?	No answer in this reference.	0	-
+Absent	Which bus goes from the campus to Dehradun station?	No answer in this reference.	0	-
+Absent	When is the winter semester registration deadline?	No answer in this reference.	0	-
+Absent	Which scholarship covers the cost of a laptop?	No answer in this reference.	0	-
+Absent	How many credits are needed for the robotics elective?	No answer in this reference.	0	-

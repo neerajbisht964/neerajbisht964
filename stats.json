@@ -1,0 +1,21 @@
+{
+  "overlap": {
+    "correct": 19,
+    "avg_ms": 2.578,
+    "peak_MiB": 35.73,
+    "unsupported": 6,
+    "refused": 5
+  },
+  "bm25": {
+    "correct": 22,
+    "avg_ms": 2.563,
+    "peak_MiB": 36.05,
+    "unsupported": 3,
+    "refused": 5
+  },
+  "runtime": [
+    "Linux",
+    "x86_64",
+    "3.12.16"
+  ]
+}
